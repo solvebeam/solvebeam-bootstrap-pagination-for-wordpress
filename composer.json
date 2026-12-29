@@ -35,9 +35,9 @@
 	},
 	"require-dev": {
 		"phpstan/phpstan": "^2.1",
-		"pronamic/wp-coding-standards": "^2.5",
 		"rector/rector": "^2.3",
 		"roots/wordpress-no-content": "^6.7",
+		"solvebeam/wp-coding-standards": "^2.0.1",
 		"szepeviktor/phpstan-wordpress": "^2.0",
 		"vimeo/psalm": "^6.8",
 		"wp-cli/dist-archive-command": "*",
